@@ -1,42 +1,38 @@
-# Analisi performance e salari dei giocatori NBA (2017-2018)
+# NBA Players Performance and Salaries Analysis (2017-2018)
 
-Questo progetto analizza la relazione tra **performance statistiche** e **salari dei giocatori NBA** durante la stagione 2017-2018.  
-L’analisi è stata sviluppata come progetto universitario da **Giulia de Innocentiis** e **Tommaso Pozzi**.
+This project analyzes the relationship between **statistical performance** and **player salaries** in the NBA during the 2017-2018 season.  
+The analysis was developed as a university project by **Giulia de Innocentiis** and **Tommaso Pozzi**.
 
 ## 📊 Dataset
-Sono stati utilizzati due dataset (fonte Kaggle):
+Two datasets were used (source: Kaggle):
 - [NBA Season 2017-18 Salary](https://www.kaggle.com/code/koki25ando/nba-salary-prediction-using-multiple-regression/input?select=NBA_season1718_salary.csv)  
 - [NBA Season 2017-18 Player Stats](https://www.kaggle.com/code/koki25ando/nba-salary-prediction-using-multiple-regression/input?select=Seasons_Stats.csv)  
 
-I dataset sono stati uniti tramite il nome univoco del giocatore e ripuliti da valori mancanti.  
-Successivamente è stata effettuata una **selezione di variabili tramite PCA**, mantenendo le più rilevanti.
+The datasets were merged through the unique player name and cleaned from missing values.  
+A **variable selection via PCA** was then performed, keeping only the most relevant ones.
 
-## 🔍 Metodologia
-Il progetto si articola in tre fasi principali:
+## 🔍 Methodology
+The project is structured into three main phases:
 
 1. **Model-based Clustering**  
-   - Identificazione di possibili gruppi di giocatori utilizzando misture gaussiane.  
-   - Confronto tra modelli (BIC e ICL).  
-   - Interpretazione dei cluster in base a età, rimbalzi, percentuali di tiro e partite giocate.
+   - Identification of potential groups of players using Gaussian mixtures.  
+   - Comparison of models (BIC and ICL).  
+   - Interpretation of clusters based on age, rebounds, shooting percentages, and games played.
 
 2. **Model-based Classification**  
-   - Suddivisione dei giocatori in tre classi salariali: **Low**, **Medium**, **High**.  
-   - Stima di modelli EDDA e confronto tramite Cross Validation, BIC e Classification Error Rate.  
-   - Valutazione predittiva su **training/test set** con accuracy ≈ **87%**.
+   - Division of players into three salary classes: **Low**, **Medium**, **High**.  
+   - Estimation of EDDA models and comparison through Cross Validation, BIC, and Classification Error Rate.  
+   - Predictive evaluation on a **training/test split** with an accuracy of ≈ **87%**.
 
 3. **Mixture of Experts Model (MoE)**  
-   - Utilizzo di covariate (selezionate con PCA) per spiegare la variabile **salary** (trasformata log).  
-   - Identificazione di 3 cluster salariali distinti (top player, giocatori medi, riserve).  
+   - Use of covariates (selected through PCA) to explain the **salary** variable (log-transformed).  
+   - Identification of 3 distinct salary clusters (top players, mid-level players, bench players).  
 
-## 📈 Risultati principali
-- Il salario dei giocatori è **strettamente legato alla performance**.  
-- Sono stati individuati **cluster ben definiti**:  
-  - **Giovani emergenti** (salario basso, poche partite giocate).  
-  - **Giocatori medi** (salario medio, statistiche intermedie).  
-  - **Top player** (salario alto, ottime performance: es. LeBron James, Stephen Curry).  
-- I modelli utilizzati mostrano una **buona capacità predittiva** nonostante l’inevitabile presenza di variabili latenti (infortuni, fattori psicologici, ecc.).
-
-
-
-
+## 📈 Key Findings
+- NBA salaries are **strongly linked to performance**.  
+- **Well-defined clusters** were identified:  
+  - **Young emerging players** (low salary, few games played).  
+  - **Mid-level players** (medium salary, average stats).  
+  - **Top players** (high salary, strong performance: e.g., LeBron James, Stephen Curry).  
+- The models show **good predictive power**, despite the presence of latent variables (injuries, psychological factors, etc.).
 
