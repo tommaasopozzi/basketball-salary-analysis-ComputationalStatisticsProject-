@@ -46,10 +46,5 @@ Il progetto si articola in tre fasi principali:
 - `data/` → Dataset originali (non inclusi per dimensioni, scaricabili da Kaggle).  
 - `scripts/` → Script in R per riprodurre l’analisi.  
 
-## 👥 Autori
-- Giulia de Innocentiis (Matricola 865084)  
-- Tommaso Pozzi (Matricola 864654)  
 
-## 📜 Licenza
-Questo progetto è a scopo puramente **didattico e accademico**.  
-I dataset appartengono a **Kaggle** e alla **NBA**.
+
