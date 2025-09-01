@@ -36,15 +36,7 @@ Il progetto si articola in tre fasi principali:
   - **Top player** (salario alto, ottime performance: es. LeBron James, Stephen Curry).  
 - I modelli utilizzati mostrano una **buona capacità predittiva** nonostante l’inevitabile presenza di variabili latenti (infortuni, fattori psicologici, ecc.).
 
-## 🛠️ Tecnologie e librerie
-- **R** (analisi statistica e modelli)  
-- **Plotly** per la visualizzazione interattiva  
-- Metodi: PCA, Model-based Clustering, EDDA, Mixture of Experts  
 
-## 📂 Struttura del progetto
-- `report.pdf` → Relazione completa con introduzione, analisi, risultati e conclusioni.  
-- `data/` → Dataset originali (non inclusi per dimensioni, scaricabili da Kaggle).  
-- `scripts/` → Script in R per riprodurre l’analisi.  
 
 
 
